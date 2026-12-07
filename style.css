@@ -1,0 +1,678 @@
+/* =========================
+LITTLE TEDDY
+REYHAN'S 2ND BIRTHDAY
+========================= */
+
+:root {
+--cream: #F8F1E7;
+--white: #FFFDF9;
+--sage: #A8B49A;
+--sage-dark: #71816B;
+--yellow: #F1D99B;
+--brown: #806B58;
+--text: #625548;
+--soft-pink: #EEDDD4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: 'Nunito', sans-serif;
+background: var(--cream);
+color: var(--text);
+overflow-x: hidden;
+}
+
+section {
+width: 100%;
+padding: 85px 20px;
+text-align: center;
+}
+
+h1, h2, h3 {
+font-family: 'Baloo 2', cursive;
+font-weight: 700;
+}
+
+h1 {
+font-size: clamp(2.2rem, 7vw, 3.8rem);
+line-height: 1.2;
+}
+
+h2 {
+font-size: clamp(1.8rem, 5vw, 2.7rem);
+margin-bottom: 20px;
+}
+
+p {
+line-height: 1.8;
+}
+
+/* OPENING */
+
+.opening {
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+position: relative;
+background:
+radial-gradient(circle at top left, #FFFDF9 0%, transparent 35%),
+var(--cream);
+overflow: hidden;
+}
+
+.teddy {
+font-size: 100px;
+margin-bottom: 15px;
+animation: float 3s ease-in-out infinite;
+}
+
+.small-title,
+.section-label {
+font-size: 11px;
+letter-spacing: 4px;
+font-weight: 800;
+color: var(--sage-dark);
+margin-bottom: 15px;
+}
+
+.opening h1 {
+color: var(--brown);
+}
+
+.opening h2 {
+color: var(--sage-dark);
+font-size: 2.5rem;
+margin: 5px 0;
+}
+
+.subtitle {
+max-width: 300px;
+margin: 10px auto 25px;
+font-size: 15px;
+color: var(--text);
+}
+
+.decoration {
+position: absolute;
+font-size: 45px;
+opacity: 0.7;
+}
+
+.cloud {
+top: 12%;
+left: 8%;
+}
+
+.star {
+top: 20%;
+right: 12%;
+color: var(--yellow);
+font-size: 35px;
+}
+
+/* BIRTHDAY DATE */
+
+.birthday-date {
+display: flex;
+align-items: center;
+gap: 12px;
+padding: 15px 28px;
+background: var(--white);
+border-radius: 20px;
+box-shadow: 0 8px 25px rgba(128, 107, 88, 0.08);
+margin-bottom: 25px;
+}
+
+.birthday-date span {
+font-family: 'Baloo 2', cursive;
+font-size: 45px;
+font-weight: 800;
+color: var(--sage-dark);
+line-height: 1;
+}
+
+.birthday-date div {
+display: flex;
+flex-direction: column;
+text-align: left;
+}
+
+.birthday-date strong {
+font-size: 15px;
+letter-spacing: 2px;
+}
+
+.birthday-date small {
+font-size: 10px;
+letter-spacing: 2px;
+}
+
+/* BUTTON */
+
+.open-button,
+.location-button {
+display: inline-block;
+padding: 13px 30px;
+border: none;
+border-radius: 30px;
+background: var(--sage);
+color: white;
+font-family: 'Nunito', sans-serif;
+font-size: 14px;
+font-weight: 800;
+text-decoration: none;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.open-button:hover,
+.location-button:hover {
+background: var(--sage-dark);
+transform: translateY(-3px);
+}
+
+.footer-text {
+margin-top: 35px;
+font-size: 12px;
+color: var(--brown);
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+background: var(--white);
+}
+
+.countdown-section h2 {
+color: var(--brown);
+}
+
+.countdown-container {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 12px;
+margin-top: 30px;
+}
+
+.countdown-box {
+width: 75px;
+padding: 18px 8px;
+background: var(--cream);
+border-radius: 15px;
+}
+
+.countdown-box span {
+display: block;
+font-family: 'Baloo 2', cursive;
+font-size: 28px;
+font-weight: 800;
+color: var(--sage-dark);
+}
+
+.countdown-box small {
+font-size: 11px;
+color: var(--brown);
+}
+
+/* LOCATION */
+
+.location-section {
+background: var(--cream);
+}
+
+.location-card {
+max-width: 400px;
+margin: 30px auto 0;
+padding: 35px 25px;
+background: var(--white);
+border-radius: 25px;
+box-shadow: 0 10px 30px rgba(128, 107, 88, 0.07);
+}
+
+.location-icon {
+font-size: 40px;
+margin-bottom: 15px;
+}
+
+.location-card h3 {
+font-size: 22px;
+color: var(--brown);
+margin-bottom: 12px;
+}
+
+.location-name {
+font-weight: 800;
+color: var(--sage-dark);
+}
+
+.location-address {
+font-size: 14px;
+margin: 8px 0 25px;
+}
+
+.location-button {
+font-size: 13px;
+}
+
+/* GREETING */
+
+.greeting-section {
+background: var(--soft-pink);
+}
+
+.greeting-section h2 {
+color: var(--brown);
+}
+
+.greeting-section p:not(.section-label) {
+max-width: 550px;
+margin: auto;
+font-size: 15px;
+}
+
+.teddy-decoration {
+font-size: 65px;
+margin-top: 25px;
+}
+
+/* PARENTS */
+
+.parents-section {
+background: var(--white);
+}
+
+.parents-card {
+max-width: 320px;
+margin: 30px auto 0;
+padding: 30px;
+background: var(--cream);
+border-radius: 25px;
+}
+
+.parents-card p {
+font-size: 13px;
+color: var(--sage-dark);
+font-weight: 800;
+letter-spacing: 2px;
+}
+
+.parents-card h3 {
+font-size: 25px;
+color: var(--brown);
+}
+
+.heart {
+font-size: 30px;
+color: #D6A99B;
+margin: 12px 0;
+}
+
+/* GALLERY */
+
+.gallery-section {
+background: var(--cream);
+}
+
+.gallery-container {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+margin-top: 30px;
+}
+
+.photo-placeholder {
+width: 140px;
+height: 160px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background: var(--white);
+border-radius: 18px;
+box-shadow: 0 5px 15px rgba(128, 107, 88, 0.06);
+}
+
+.photo-placeholder span {
+font-size: 35px;
+}
+
+.photo-placeholder p {
+font-size: 12px;
+margin-top: 8px;
+color: var(--sage-dark);
+}
+
+/* WISHES */
+
+.wishes-section {
+background: var(--soft-pink);
+}
+
+.wishes-section p:not(.section-label) {
+max-width: 500px;
+margin: auto;
+}
+
+.wish-decoration {
+font-size: 35px;
+margin-top: 25px;
+}
+
+/* CLOSING */
+
+.closing-section {
+min-height: 90vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background: var(--sage);
+color: white;
+}
+
+.closing-section h1,
+.closing-section h2 {
+color: white;
+}
+
+.closing-section h1 {
+max-width: 500px;
+}
+
+.closing-section .teddy {
+font-size: 85px;
+}
+
+.closing-section p {
+margin-top: 15px;
+}
+
+.closing-date {
+margin-top: 25px;
+padding: 12px 25px;
+border: 1px solid rgba(255,255,255,0.6);
+border-radius: 25px;
+letter-spacing: 3px;
+font-size: 12px;
+font-weight: 800;
+}
+
+.closing-section .footer-text {
+color: white;
+}
+
+/* ANIMATION */
+
+@keyframes float {
+0%, 100% {
+transform: translateY(0);
+}
+
+50% {
+    transform: translateY(-12px);
+}
+
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+
+section {
+    padding: 70px 18px;
+}
+
+.teddy {
+    font-size: 80px;
+}
+
+.countdown-container {
+    gap: 8px;
+}
+
+.countdown-box {
+    width: 68px;
+    padding: 14px 5px;
+}
+
+.gallery-container {
+    gap: 10px;
+}
+
+.photo-placeholder {
+    width: 105px;
+    height: 135px;
+}
+
+}
+/* GALLERY PHOTO */
+
+.gallery-photo {
+    width: 140px;
+    height: 170px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: var(--white);
+    box-shadow: 0 5px 15px rgba(128, 107, 88, 0.08);
+}
+
+.gallery-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .gallery-photo {
+        width: 105px;
+        height: 135px;
+    }
+}
+/* INVITATION OPENING */
+
+.invitation-content {
+    display: block;
+    animation: fadeIn 1s ease;
+}
+
+.invitation-content[hidden] {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* BACK BUTTON */
+
+.back-button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    background: var(--sage);
+    color: white;
+    font-family: 'Nunito', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+}
+/* TEDDY ANIMATION */
+
+.teddy {
+    animation: teddyFloat 3s ease-in-out infinite;
+}
+
+@keyframes teddyFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+}
+
+/* DECORATION ANIMATION */
+
+.decoration {
+    animation: decorationFloat 4s ease-in-out infinite;
+}
+
+@keyframes decorationFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+/* FLOATING CLOUD AND STAR */
+
+.cloud {
+    animation: cloudFloat 5s ease-in-out infinite;
+}
+
+.star {
+    animation: starTwinkle 2s ease-in-out infinite;
+}
+
+@keyframes cloudFloat {
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(12px);
+    }
+}
+
+@keyframes starTwinkle {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+/* SECTION ANIMATION */
+
+.invitation-content section {
+    animation: sectionAppear 1s ease both;
+}
+
+@keyframes sectionAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* GALLERY HOVER EFFECT */
+
+.gallery-photo {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery-photo:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 12px 25px rgba(128, 107, 88, 0.18);
+}
+
+.gallery-photo img {
+    transition: transform 0.5s ease;
+}
+
+.gallery-photo:hover img {
+    transform: scale(1.08);
+}
+/* BUTTON ANIMATION */
+
+.open-button {
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(113, 129, 107, 0.2);
+}
+
+.open-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(113, 129, 107, 0.3);
+}
+
+.open-button:active {
+    transform: scale(0.95);
+}
+/* COUNTDOWN ANIMATION */
+
+.countdown-box {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: countdownFloat 3s ease-in-out infinite;
+}
+
+.countdown-box:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.countdown-box:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.countdown-box:nth-child(4) {
+    animation-delay: 0.9s;
+}
+
+@keyframes countdownFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+/* LOCATION BUTTON EFFECT */
+
+.location-button {
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(113, 129, 107, 0.15);
+}
+
+.location-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(113, 129, 107, 0.25);
+}
+
+.location-button:active {
+    transform: scale(0.95);
+}

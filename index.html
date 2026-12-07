@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F8F1E7">
+
+    <title>Reyhan's 2nd Birthday</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- WHATSAPP PREVIEW -->
+<meta property="og:title" content="Little Teddy - Reyhan's 2nd Birthday">
+<meta property="og:description" content="You're invited to celebrate Reyhan's 2nd birthday!">
+<meta property="og:image" content="NANTI-ISI-URL-FOTO">
+<meta property="og:type" content="website">
+<meta property="og:url" content="NANTI-ISI-LINK-WEBSITE">
+</head>
+
+<body>
+
+    <!-- COVER -->
+    <section class="opening" id="cover">
+
+        <div class="decoration cloud">☁️</div>
+        <div class="decoration star">✦</div>
+
+        <div class="teddy">🧸</div>
+
+        <p class="small-title">A SPECIAL DAY IS COMING</p>
+
+        <h1>Happy 2nd Birthday!</h1>
+
+        <h2>Reyhan</h2>
+
+        <p class="subtitle">
+            Two years of love, laughter,
+            and little adventures.
+        </p>
+
+        <div class="birthday-date">
+            <span>03</span>
+            <div>
+                <strong>JUNE</strong>
+                <small>2027</small>
+            </div>
+        </div>
+
+        <button class="open-button" onclick="openInvitation()">
+            Open Invitation ♡
+        </button>
+
+        <p class="footer-text">Made with love by Mom & Dad ♡</p>
+
+    </section>
+
+
+    <!-- ISI UNDANGAN -->
+    <main id="invitation" class="invitation-content" hidden>
+      <button class="back-button" onclick="closeInvitation()">
+    ← Kembali
+      </button>
+
+        <!-- COUNTDOWN -->
+        <section class="countdown-section" id="countdown">
+
+            <p class="section-label">SAVE THE DATE</p>
+
+            <h2>Counting Down to Reyhan's Day</h2>
+
+            <div class="countdown-container">
+
+                <div class="countdown-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GREETING -->
+        <section class="greeting-section" id="greeting">
+
+            <p class="section-label">A LITTLE CELEBRATION</p>
+
+            <h2>Our Little Sunshine</h2>
+
+            <p>
+    Selamat ulang tahun untuk putra kecil kami,
+    Reyhan Arfhan Pratama.
+
+    Hari ini menjadi hari istimewa untuk merayakan
+    dua tahun penuh kebahagiaan dan kenangan indah
+    dalam hidupmu.
+            </p>
+
+            <div class="teddy-decoration">🧸</div>
+
+        </section>
+
+
+        <!-- PARENTS -->
+        <section class="parents-section" id="parents">
+
+            <p class="section-label">WITH LOVE</p>
+
+            <h2>From Your Loving Parents</h2>
+
+            <div class="parents-card">
+
+                <p>Mom</p>
+                <h3>Salwa</h3>
+
+                <div class="heart">♡</div>
+
+                <p>Dad</p>
+                <h3>Adit</h3>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="gallery-section" id="gallery">
+
+            <p class="section-label">LITTLE MEMORIES</p>
+
+            <h2>Our Little Reyhan</h2>
+
+            <p>
+                Every little moment becomes
+                a beautiful memory.
+            </p>
+
+            <div class="gallery-container">
+
+                <div class="gallery-photo">
+                    <img src="images/foto1.jpg" alt="Foto Reyhan 1">
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="images/foto2.jpg" alt="Foto Reyhan 2">
+                </div>
+
+                <div class="gallery-photo">
+                    <img src="images/foto3.jpg" alt="Foto Reyhan 3">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WISHES -->
+        <section class="wishes-section" id="wishes">
+
+            <p class="section-label">SPECIAL WISHES</p>
+
+            <h2>Dear Reyhan</h2>
+
+            <p>
+    Semoga Reyhan selalu tumbuh
+    dikelilingi cinta, kebahagiaan, dan kebaikan.
+
+    Semoga setiap langkah kecil Reyhan
+    membawa banyak pengalaman indah.
+
+    Teruslah tersenyum, anak hebat.
+    Kamu selalu dicintai lebih dari yang bisa diungkapkan dengan kata-kata.
+            </p>
+
+            <div class="wish-decoration">♡ 🧸 ♡</div>
+
+        </section>
+
+<!-- LOCATION -->
+        <section class="location-section" id="location">
+
+            <p class="section-label">COME AND CELEBRATE</p>
+
+            <h2>Birthday Location</h2>
+
+            <div class="location-card">
+
+                <div class="location-icon">📍</div>
+
+                <h3>Reyhan's Birthday Party</h3>
+
+                <p class="location-name">Gg. Sukuri</p>
+
+                <p class="location-address">
+                    Jl. Belakang Masjid Jami
+                </p>
+
+                <a href="https://maps.app.goo.gl/KDCHW6K3Yqb1Ky8h7"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="location-button">
+                    Open Google Maps ↗
+                </a>
+
+            </div>
+
+        </section>
+      
+        <!-- CLOSING -->
+        <section class="closing-section" id="closing">
+        
+
+            <div class="teddy">🧸</div>
+
+            <h2>Once Again,</h2>
+
+            <h1>Happy 2nd Birthday, Reyhan!</h1>
+
+            <p>
+                With endless love,
+                Mom Salwa & Dad Adit.
+            </p>
+
+            <div class="closing-date">
+                03 JUNE 2027
+            </div>
+
+            <p class="footer-text">
+                Made with love ♡
+                <br>
+                N.A.S. Studio
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
